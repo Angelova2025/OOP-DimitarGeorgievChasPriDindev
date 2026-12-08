@@ -3,46 +3,37 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
 namespace ZadachaChetiri
 {
-    internal class Rover
+    internal abstract class Rover
     {
-        abstract class RoverBase
+        public string Name { get; set; }
+        public int Energy { get; set; }
+
+        public Rover(string name, int energy)
         {
+            Name = name;
+            Energy = energy;
+        }
 
-            abstract class Rover
+        public abstract int GetEnergyCost(int distance);
+
+        public void Travel(int distance)
+        {
+            int cost = GetEnergyCost(distance);
+
+            if (Energy >= cost)
             {
-                private string name;
-                private int energy;
-                public string Name { get; set; }
-                public int Energy { get; set; }
+                Energy -= cost;
 
-                public Rover(string name, int energy)
-                {
-                    Name = name;
-                    Energy = energy;
-                }
-
-                public abstract int GetEnergyCost(int distance);
-
-                public void Travel(int distance)
-                {
-                    int cost = GetEnergyCost(distance);
-
-                    if (Energy >= cost)
-                    {
-                        Energy -= cost;
-                        Console.WriteLine($"{Name} достигна модула. Оставаща енергия: {Energy}.");
-                    }
-                    else
-                    {
-                        int missing = cost - Energy;
-                        Console.WriteLine($"{Name} остава на място. Не достигат {missing} единици енергия.");
-                    }
-                }
+                Console.WriteLine($"{Name} достигна модула. Оставаща енергия: {Energy}.");
             }
+            else
+            {
+                int missing = cost - Energy;
 
+                Console.WriteLine($"{Name} остава на място. Не достигат {missing} единици енергия.");
+            }
         }
     }
 }
