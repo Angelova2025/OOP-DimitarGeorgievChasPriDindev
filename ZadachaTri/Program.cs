@@ -4,12 +4,10 @@
     {
         static void Main(string[] args)
         {
-             Character character = new Character("Димитър Андонов");
-             character.Speak();
-             Dragon dragon = new Dragon("Георги");
-             dragon.Speak();
-             Wizard wizard = new Wizard("Патрик");
-             wizard.Speak();
+            IReward coin = new Coin();
+            IReward crystal = new Crystal();
+            int total = 2 * coin.GetPoints() + crystal.GetPoints();
+            Console.WriteLine($"Общо точки: {total}");
         }
     }
 }
