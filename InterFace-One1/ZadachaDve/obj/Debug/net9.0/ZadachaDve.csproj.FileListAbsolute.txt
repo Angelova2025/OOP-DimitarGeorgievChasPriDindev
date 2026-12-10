@@ -1,0 +1,14 @@
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\bin\Debug\net9.0\ZadachaDve.exe
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\bin\Debug\net9.0\ZadachaDve.deps.json
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\bin\Debug\net9.0\ZadachaDve.runtimeconfig.json
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\bin\Debug\net9.0\ZadachaDve.dll
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\bin\Debug\net9.0\ZadachaDve.pdb
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ZadachaDve.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ZadachaDve.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ZadachaDve.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ZadachaDve.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ZadachaDve.dll
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\refint\ZadachaDve.dll
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ZadachaDve.pdb
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ZadachaDve.genruntimeconfig.cache
+C:\Users\Lenovo\source\repos\ZadachaEdno\ZadachaDve\obj\Debug\net9.0\ref\ZadachaDve.dll
